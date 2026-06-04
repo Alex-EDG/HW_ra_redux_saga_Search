@@ -1,0 +1,7 @@
+@url = http://localhost:7075
+
+###
+
+GET {{url}}/api/search?q=${text}
+
+###
